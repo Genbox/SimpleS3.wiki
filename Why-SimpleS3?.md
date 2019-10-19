@@ -14,5 +14,6 @@ Amazon already created a library for S3 that can be [found here](https://github.
     - No logger abstractions make it difficult to integrate
     - No interfaces make it hard to mock certain features
 7. It is not designed for high-performance, low-memory scenarios. The garbage collector withs on overtime trying to keep up with the millions of objects being created. Memory usage is quite high because of it.
+8. It has very little client-side validation and as a result, it relies on server-side validation. This means a lot of wasted bandwidth on requests. SimpleS3 is designed to validate as much as possible before sending the request.
 
 To solve the problems above, I created this library as an alternative to the official S3 library. I think S3 is a great service and everyone should be able to use it with ease, without sacrificing security, performance or flexibility.
