@@ -93,7 +93,7 @@ client.GetObjectAsync("bucket", "key", req =>
 });
 ```
 
-#### Features:
+#### Features
 - Low memory usage due to request object pooling
 - Multiple concurrent requests via asynchronous IO completion ports for optimum performance
 - Can be created using dependency injection via the `AddSimpleS3Core()` extension to [Microsoft.Extensions.DependencyInjection](https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/).
@@ -108,6 +108,24 @@ Working with this layer is extremely simple, but also quite limited in flexibili
 S3Client client = new S3Client("KeyId", "AccessKey", AwsRegion.EuWest1);
 await client.GetObjectAsync("bucket","key");
 ```
-#### Features:
+#### Features
 - Instance invocation
 - Can be created using dependency injection via the `AddSimpleS3()` extension.
+
+## 6. Fluent API
+This layer provides an extremely easy to use API for downloading and uploading objects. It is designed with usability in mind, and the fluent writing style gives a convenient way to succinctly describe a lot of properties.
+
+#### Example
+In this example, we download a file using encryption with a customer key. If you look closely, we don't have to set the encryption algorithm or an MD5 of the key - this is all taken care of by SimpleS3.
+
+```csharp
+await client.Transfer
+    .Download("MyBucket", "MyObject")
+    .WithEncryptionCustomerKey(new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 })
+    .ExecuteAsync();
+```
+
+#### Features
+- Fluent syntax for upload/download of objects
+- All methods designed for ease of use
+- Supports normal or multipart upload/download
