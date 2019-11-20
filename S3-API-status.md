@@ -84,7 +84,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutObjectRetention
 * PutObjectTagging
 * PutPublicAccessBlock
-* RestoreObject
+* **RestoreObject**
 * SelectObjectContent
 * **UploadPart**
 * UploadPartCopy
