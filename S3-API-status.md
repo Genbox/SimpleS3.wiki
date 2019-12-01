@@ -55,8 +55,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * ListBucketMetricsConfigurations
 * **ListBuckets**
 * **ListMultipartUploads**
-* ListObjects
-* **ListObjectsV2**
+* **ListObjects**
 * ListObjectVersions
 * **ListParts**
 * PutBucketAccelerateConfiguration
