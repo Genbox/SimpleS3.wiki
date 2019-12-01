@@ -2,7 +2,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 
 * **AbortMultipartUpload**
 * **CompleteMultipartUpload**
-* CopyObject
+* **CopyObject**
 * **CreateBucket**
 * **CreateMultipartUpload**
 * **DeleteBucket**
