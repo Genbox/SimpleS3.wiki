@@ -1,6 +1,6 @@
 Amazon already created a library for S3 that can be [found here](https://github.com/aws/aws-sdk-net). While it is a great API for a lot of people, I found it had a lot of problems. Here are the advantages of using SimpleS3:
 
-1. It works with third-party services such as Wasabi and Minio. Amazons AWSSDK [does not](https://github.com/aws/aws-sdk-net/issues/933).
+1. It works with third-party services such as Wasabi and Minio. Amazon's AWS SDK [does not](https://github.com/aws/aws-sdk-net/issues/933).
 2. It is very easy to use for newcomers. In AWS SDK you have to click through 10 pages of documentation just to upload an object.
 3. It is very small in size. SimpleS3 is just 520 kb in size, where AWS SDK is 3.5 MB.
 4. Built with simplicity in mind. In AWS SDK you have to do a lot of guesswork to use certain features.
