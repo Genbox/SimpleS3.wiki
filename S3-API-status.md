@@ -48,7 +48,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * GetObjectTagging
 * GetObjectTorrent
 * GetPublicAccessBlock
-* HeadBucket
+* **HeadBucket**
 * **HeadObject**
 * ListBucketAnalyticsConfigurations
 * ListBucketInventoryConfigurations
