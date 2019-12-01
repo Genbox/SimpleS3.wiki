@@ -41,7 +41,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * GetBucketVersioning
 * GetBucketWebsite
 * **GetObject**
-* GetObjectAcl
+* **GetObjectAcl**
 * GetObjectLegalHold
 * GetObjectLockConfiguration
 * GetObjectRetention
@@ -77,7 +77,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutBucketVersioning
 * PutBucketWebsite
 * **PutObject**
-* PutObjectAcl
+* **PutObjectAcl**
 * PutObjectLegalHold
 * PutObjectLockConfiguration
 * PutObjectRetention
