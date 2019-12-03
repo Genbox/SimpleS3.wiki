@@ -42,7 +42,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * GetBucketWebsite
 * **GetObject**
 * **GetObjectAcl**
-* GetObjectLegalHold
+* **GetObjectLegalHold**
 * GetObjectLockConfiguration
 * GetObjectRetention
 * GetObjectTagging
@@ -78,7 +78,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutBucketWebsite
 * **PutObject**
 * **PutObjectAcl**
-* PutObjectLegalHold
+* **PutObjectLegalHold**
 * PutObjectLockConfiguration
 * PutObjectRetention
 * PutObjectTagging
