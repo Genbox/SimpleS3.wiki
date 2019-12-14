@@ -43,7 +43,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * **GetObject**
 * **GetObjectAcl**
 * **GetObjectLegalHold**
-* GetObjectLockConfiguration
+* **GetObjectLockConfiguration**
 * GetObjectRetention
 * GetObjectTagging
 * GetObjectTorrent
@@ -79,7 +79,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * **PutObject**
 * **PutObjectAcl**
 * **PutObjectLegalHold**
-* PutObjectLockConfiguration
+* **PutObjectLockConfiguration**
 * PutObjectRetention
 * PutObjectTagging
 * PutPublicAccessBlock
