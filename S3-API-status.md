@@ -14,7 +14,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * DeleteBucketMetricsConfiguration
 * DeleteBucketPolicy
 * DeleteBucketReplication
-* DeleteBucketTagging
+* **DeleteBucketTagging**
 * DeleteBucketWebsite
 * **DeleteObject**
 * **DeleteObjects**
@@ -37,7 +37,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * GetBucketPolicyStatus
 * GetBucketReplication
 * GetBucketRequestPayment
-* GetBucketTagging
+* **GetBucketTagging**
 * GetBucketVersioning
 * GetBucketWebsite
 * **GetObject**
@@ -73,7 +73,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutBucketPolicy
 * PutBucketReplication
 * PutBucketRequestPayment
-* PutBucketTagging
+* **PutBucketTagging**
 * PutBucketVersioning
 * PutBucketWebsite
 * **PutObject**
