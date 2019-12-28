@@ -55,7 +55,8 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * ListBucketMetricsConfigurations
 * **ListBuckets**
 * **ListMultipartUploads**
-* **ListObjects**
+* ~~ListObjects~~ (deprecated - Use ListObjectsV2 instead)
+* **ListObjectsV2**
 * ListObjectVersions
 * **ListParts**
 * PutBucketAccelerateConfiguration
@@ -64,11 +65,11 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutBucketCors
 * PutBucketEncryption
 * PutBucketInventoryConfiguration
-* PutBucketLifecycle
+* ~~PutBucketLifecycle~~ (deprecated - Use PutBucketLifecycleConfiguration instead)
 * PutBucketLifecycleConfiguration
 * PutBucketLogging
 * PutBucketMetricsConfiguration
-* PutBucketNotification
+* ~~PutBucketNotification~~ (deprecated - Use PutBucketNotificationConfiguration instead)
 * PutBucketNotificationConfiguration
 * PutBucketPolicy
 * PutBucketReplication
