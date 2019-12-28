@@ -20,7 +20,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * **DeleteObjects**
 * DeleteObjectTagging
 * DeletePublicAccessBlock
-* GetBucketAccelerateConfiguration
+* **GetBucketAccelerateConfiguration**
 * GetBucketAcl
 * GetBucketAnalyticsConfiguration
 * GetBucketCors
@@ -59,7 +59,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * **ListObjectsV2**
 * ListObjectVersions
 * **ListParts**
-* PutBucketAccelerateConfiguration
+* **PutBucketAccelerateConfiguration**
 * PutBucketAcl
 * PutBucketAnalyticsConfiguration
 * PutBucketCors
