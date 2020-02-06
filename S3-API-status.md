@@ -66,7 +66,7 @@ The items in bold have been implemented. See the [official S3 API docs](https://
 * PutBucketEncryption
 * PutBucketInventoryConfiguration
 * ~~PutBucketLifecycle~~ (deprecated - Use PutBucketLifecycleConfiguration instead)
-* PutBucketLifecycleConfiguration
+* **PutBucketLifecycleConfiguration**
 * PutBucketLogging
 * PutBucketMetricsConfiguration
 * ~~PutBucketNotification~~ (deprecated - Use PutBucketNotificationConfiguration instead)
