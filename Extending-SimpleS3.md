@@ -125,7 +125,7 @@ public class ObjectOperations : IObjectOperations
 It simply takes in the request and gives back a response. The `_requestHandler` field is already present in the class when you extend it. Remember to take in a CancellationToken in your method as well.
 
 #### Client
-The clients are part of the higher-level APIs and make it easier for users to send a request without a lot of boilerplate code.
+The clients are part of the higher-level APIs and make it easier for users to send a request without a lot of boilerplate code. If your request/response is related to objects, then add your method to `S3ObjectClient`. If they are related to buckets, add your method to the `S3BucketClient` instead.
 
 Here we have added the `GetObjectAsync` method to `S3ObjectClient`:
 
