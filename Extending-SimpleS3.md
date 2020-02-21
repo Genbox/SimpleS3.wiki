@@ -1,8 +1,8 @@
 #### Introduction
 SimpleS3 is designed to be easy to extend with new functions. If you want to contribute support for a new function, these are the places you should change:
 
-- Request & RequestMarshal
-- Response & ResponseMarshal
+- Request & a request marshaller
+- Response & a response marshaller
 - Operations
 - Client
 
@@ -29,7 +29,7 @@ Once you have generated files, you can simply move them into the SimpleS3.Core p
 ```
 
 #### Requests
-Each S3 function needs something that maps from user input to something we can send to the Amazon S3 server. In our case, this is a _Request_ that holds user input and a _RequestMarshal_ that translates it from user input to on-the-wire format.
+A request is just a simple class that holds all the user input. Amazon S3 takes in values in their requests, so you need a property for each value that S3 accepts.
 
 Here is an example of a request:
 
@@ -50,32 +50,32 @@ public class GetObjectRequest : BaseRequest, IHasRequestPayer
 }
 ```
 
-Notice how it inherits from `BaseRequest `and `IHasRequestPayer`. All requests need to inherit from `BaseRequest`, but the interesting part is the `IHasRequestPayer` interface. SimpleS3 comes with a lot of built-in interfaces that helps with keeping a common name for common properties across requests, so if your request has support for RequestPayer, simply inherit from the `IHasRequestPayer` interface and you are good to go. A really nice feature is that SimpleS3 automatically detect that you inherit from `IHasRequestPayer` and maps it, so you don't need to do anything. However, let's say you implement a custom property, then you need a request marshaller.
+Notice how it inherits from `BaseRequest` and `IHasRequestPayer`. All requests need to inherit from `BaseRequest`, but the interesting part is the `IHasRequestPayer` interface. SimpleS3 comes with a lot of built-in interfaces that help with keeping a standard name for common properties across requests, so if your request has support for RequestPayer, simply inherit from the `IHasRequestPayer` interface and you are good to go. A really nice feature is that SimpleS3 automatically detect that you inherit from `IHasRequestPayer` and maps it, so you don't need to create a marshaller. However, if your request has a custom property, then you need a request marshaller.
 
 #### Request Marshaller
-A request marshaller translates your Request to a HTTP request. HTTP works with headers and parameters, so we need to map your request to one or both of those.
+A request marshaller translates your request to an Amazon S3 HTTP request. HTTP works with headers and parameters, so we need to map your request to those.
 
-Note: If your request only inherts from one of the `IHasXXXXX` interfaces and have no other properties, you don't need to create a custom request marshal.
+Note: If your request only inherits from one of the `IHasXXXXX` interfaces and have no other properties, you don't need to create a custom request marshal.
 
-Here is an example:
+Here is an example of a request marshaller:
 
 ```csharp
 internal class GetObjectRequestMarshal : IRequestMarshal<GetObjectRequest>
 {
-    public Stream MarshalRequest(GetObjectRequestrequest, IConfig config)
+    public Stream MarshalRequest(GetObjectRequest request, IConfig config)
     {
-        request.SetHeader(AmzHeaders.XAmzRequestPayer, hasRequestPayer.RequestPayer == Payer.Requester ? "requester" : null);
+        request.SetHeader("x-amz-request-charged", request.RequestPayer == Payer.Requester ? "requester" : null);
         return null;
     }
 }
 ```
 
-As you can see, it sets a header to "Requester" or nothing depending on the value of the RequestPayer value. We return null since we do not have a stream on the request that we need to send.
+As you can see, it sets the header `x-amz-request-charged` to "requester" if the `RequestPayer` property is set to `Payer.Requester`. We return null since we do not have a stream on the request that we need to send. If your request has stream content, return that instead.
 
 #### Response
-We need a response that contains the data that comes back from Amazon S3 after we have sent a request. Like requests, we can also inherit from `IHasXXXXX` interfaces, and if we don't have any custom properties, we don't need to make a response marshaller as well.
+We need a response that contains the data that comes back from Amazon S3 after we have sent a request. Like requests, we can also inherit from `IHasXXXXX` interfaces in responses, and if we don't have any custom properties, we don't need to make a response marshaller as well.
 
-Here is an example:
+Here is an example of a response:
 
 ```csharp
 public class GetObjectResponse : BaseResponse, IHasContent, IHasRequestCharged
@@ -90,7 +90,9 @@ All responses need to inherit from `BaseResponse`. Notice the `IHasContent` and 
 In order to map from HTTP to the request above, we need a response marshaller.
 
 #### Response marshaller
-A response marshaller maps parameters, headers and body content to an S3 response. They look like this:
+A response marshaller maps parameters, headers and body content to an S3 response.
+
+Here is an example of a response marshaller:
 
 ```csharp
 internal class GetObjectResponseMarshal : IResponseMarshal<GetObjectRequest, GetObjectResponse>
@@ -106,21 +108,26 @@ internal class GetObjectResponseMarshal : IResponseMarshal<GetObjectRequest, Get
 In this response marshaller, we set the `RequestCharged` property if the HTTP response contains a header called "x-amz-request-charged" and we set the `Content` property to the body response steam.
 
 #### Operations
-Once you have a request + marshaller and a response + marshaller, then we need to add the function to the SimpleS3 API. If your request is object based, then you add it to ObjectOperations. If it is bucket based, then you add it to BucketOperations. Operations is the lower API layer in SimpleS3 and all functions must be mapped on this level.
+Once you have a request + marshaller and a response + marshaller, then we need to add the function to the SimpleS3 API. If your request is object based, then you add it to ObjectOperations. If it is bucket based, then you add it to BucketOperations. Operations are the lower API layer in SimpleS3 and all functions must be mapped on this level.
 
-It is really simple, it looks like this:
+Here we have added the `GetObjectAclAsync` method to `ObjectOperations`:
 
 ```csharp
-public interface IObjectOperations
+public class ObjectOperations : IObjectOperations
 {
-    Task<GetObjectResponse> GetObjectAsync(GetObjectRequest request, CancellationToken token = default);
+    public Task<GetObjectAclResponse> GetObjectAsync(GetObjectRequest request, CancellationToken token = default)
+    {
+        return _requestHandler.SendRequestAsync<GetObjectRequest, GetObjectResponse>(request, token);
+    }
 }
 ```
 
-It simply takes in the request and gives back a response. Remember to take in a CancellationToken as well.
+It simply takes in the request and gives back a response. The `_requestHandler` field is already present in the class when you extend it. Remember to take in a CancellationToken in your method as well.
 
 #### Client
-The clients are part of the higher-level APIs and make it easier for users to send a request without a lot of boilerplate code. It looks like this:
+The clients are part of the higher-level APIs and make it easier for users to send a request without a lot of boilerplate code.
+
+Here we have added the `GetObjectAsync` method to `S3ObjectClient`:
 
 ```csharp
 public class S3ObjectClient : IObjectClient
