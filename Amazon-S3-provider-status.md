@@ -33,6 +33,7 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] GetBucketTagging
 * [x] GetBucketVersioning
 * [ ] GetBucketWebsite
+* [x] GetObjectLockConfiguration
 * [x] HeadBucket
 * [ ] ListBucketAnalyticsConfigurations
 * [ ] ListBucketInventoryConfigurations
@@ -67,7 +68,6 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] GetObject
 * [x] GetObjectAcl
 * [x] GetObjectLegalHold
-* [x] GetObjectLockConfiguration
 * [ ] GetObjectRetention
 * [ ] GetObjectTagging
 * [ ] GetObjectTorrent
