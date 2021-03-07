@@ -92,6 +92,6 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 ### Deprecated
 These are not going to be implemented as they are deprecated.
 
-* PutBucketLifecycle Use PutBucketLifecycleConfiguration instead
-* PutBucketNotification Use PutBucketNotificationConfiguration instead
-* ListObjects Use ListObjectsV2 instead
+* PutBucketLifecycle - Use PutBucketLifecycleConfiguration instead
+* PutBucketNotification - Use PutBucketNotificationConfiguration instead
+* ListObjects - Use ListObjectsV2 instead
