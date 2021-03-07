@@ -19,13 +19,11 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [ ] GetBucketCors
 * [ ] GetBucketEncryption
 * [ ] GetBucketInventoryConfiguration
-* [ ] GetBucketLifecycle
 * [ ] GetBucketLifecycleConfiguration
 * [ ] GetBucketLocation
+* [ ] GetBucketNotificationConfiguration
 * [ ] GetBucketLogging
 * [ ] GetBucketMetricsConfiguration
-* [ ] GetBucketNotification
-* [ ] GetBucketNotificationConfiguration
 * [ ] GetBucketPolicy
 * [ ] GetBucketPolicyStatus
 * [ ] GetBucketReplication
@@ -55,6 +53,7 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] PutBucketTagging
 * [x] PutBucketVersioning 
 * [ ] PutBucketWebsite
+* [x] PutObjectLockConfiguration
 
 ### Object operations
 * [x] AbortMultipartUpload
@@ -80,7 +79,6 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] PutObject
 * [x] PutObjectAcl
 * [x] PutObjectLegalHold
-* [x] PutObjectLockConfiguration
 * [ ] PutObjectRetention
 * [ ] PutObjectTagging
 * [ ] PutPublicAccessBlock
@@ -92,6 +90,8 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 ### Deprecated
 These are not going to be implemented as they are deprecated.
 
+* GetBucketLifecycle - Use GetBucketLifecycleConfiguration instead
+* GetBucketNotification - Use GetBucketNotificationConfiguration instead
 * PutBucketLifecycle - Use PutBucketLifecycleConfiguration instead
 * PutBucketNotification - Use PutBucketNotificationConfiguration instead
 * ListObjects - Use ListObjectsV2 instead
