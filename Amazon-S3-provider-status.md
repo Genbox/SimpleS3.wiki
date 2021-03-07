@@ -1,11 +1,8 @@
-The items with strikethrough have been implemented. See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest/API/API_Operations_Amazon_Simple_Storage_Service.html) for more info.
+See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest/API/API_Operations_Amazon_Simple_Storage_Service.html) for more info on each of the functions.
 
-* ~~AbortMultipartUpload~~
-* ~~CompleteMultipartUpload~~
-* ~~CopyObject~~
-* ~~CreateBucket~~
-* ~~CreateMultipartUpload~~
-* ~~DeleteBucket~~
+### Bucket operations
+* [x] CreateBucket
+* [x] DeleteBucket
 * DeleteBucketAnalyticsConfiguration
 * DeleteBucketCors
 * DeleteBucketEncryption
@@ -14,13 +11,9 @@ The items with strikethrough have been implemented. See the [official S3 API doc
 * DeleteBucketMetricsConfiguration
 * DeleteBucketPolicy
 * DeleteBucketReplication
-* ~~DeleteBucketTagging~~
+* [x] DeleteBucketTagging
 * DeleteBucketWebsite
-* ~~DeleteObject~~
-* ~~DeleteObjects~~
-* DeleteObjectTagging
-* DeletePublicAccessBlock
-* ~~GetBucketAccelerateConfiguration~~
+* [x] GetBucketAccelerateConfiguration
 * GetBucketAcl
 * GetBucketAnalyticsConfiguration
 * GetBucketCors
@@ -37,54 +30,68 @@ The items with strikethrough have been implemented. See the [official S3 API doc
 * GetBucketPolicyStatus
 * GetBucketReplication
 * GetBucketRequestPayment
-* ~~GetBucketTagging~~
-* ~~GetBucketVersioning~~
+* [x] GetBucketTagging
+* [x] GetBucketVersioning
 * GetBucketWebsite
-* ~~GetObject~~
-* ~~GetObjectAcl~~
-* ~~GetObjectLegalHold~~
-* ~~GetObjectLockConfiguration~~
-* GetObjectRetention
-* GetObjectTagging
-* GetObjectTorrent
-* GetPublicAccessBlock
-* ~~HeadBucket~~
-* ~~HeadObject~~
+* [x] HeadBucket
 * ListBucketAnalyticsConfigurations
 * ListBucketInventoryConfigurations
 * ListBucketMetricsConfigurations
-* ~~ListBuckets~~
-* ~~ListMultipartUploads~~
-* ~~ListObjects~~ (deprecated - Use ListObjectsV2 instead)
-* ~~ListObjectsV2~~
-* ~~ListObjectVersions~~
-* ~~ListParts~~
-* ~~PutBucketAccelerateConfiguration~~
+* [x] ListBuckets
+* [x] PutBucketAccelerateConfiguration
 * PutBucketAcl
 * PutBucketAnalyticsConfiguration
 * PutBucketCors
 * PutBucketEncryption
 * PutBucketInventoryConfiguration
-* ~~PutBucketLifecycle~~ (deprecated - Use PutBucketLifecycleConfiguration instead)
-* ~~PutBucketLifecycleConfiguration~~
+* [x] PutBucketLifecycleConfiguration
 * PutBucketLogging
 * PutBucketMetricsConfiguration
-* ~~PutBucketNotification~~ (deprecated - Use PutBucketNotificationConfiguration instead)
 * PutBucketNotificationConfiguration
 * PutBucketPolicy
 * PutBucketReplication
 * PutBucketRequestPayment
-* ~~PutBucketTagging~~
-* ~~PutBucketVersioning~~
+* [x] PutBucketTagging
+* [x] PutBucketVersioning 
 * PutBucketWebsite
-* ~~PutObject~~
-* ~~PutObjectAcl~~
-* ~~PutObjectLegalHold~~
-* ~~PutObjectLockConfiguration~~
+
+### Object operations
+* [x] AbortMultipartUpload
+* [x] CompleteMultipartUpload
+* [x] CopyObject
+* [x] CreateMultipartUpload
+* [x] DeleteObject
+* [x] DeleteObjects
+* DeleteObjectTagging
+* DeletePublicAccessBlock
+* [x] GetObject
+* [x] GetObjectAcl
+* [x] GetObjectLegalHold
+* [x] GetObjectLockConfiguration
+* GetObjectRetention
+* GetObjectTagging
+* GetObjectTorrent
+* GetPublicAccessBlock
+* [x] HeadObject
+* [x] ListMultipartUploads
+* [x] ListObjectsV2
+* [x] ListObjectVersions
+* [x] ListParts
+* [x] PutObject
+* [x] PutObjectAcl
+* [x] PutObjectLegalHold
+* [x] PutObjectLockConfiguration
 * PutObjectRetention
 * PutObjectTagging
 * PutPublicAccessBlock
-* ~~RestoreObject~~
+* [x] RestoreObject
 * SelectObjectContent
-* ~~UploadPart~~
+* [x] UploadPart
 * UploadPartCopy
+
+### Deprecated
+These are not going to be implemented as they are deprecated.
+
+* [x] PutBucketLifecycle Use PutBucketLifecycleConfiguration instead
+* [x] PutBucketNotification Use PutBucketNotificationConfiguration instead
+* [x] ListObjects Use ListObjectsV2 instead
