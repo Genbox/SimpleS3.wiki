@@ -3,57 +3,57 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 ### Bucket operations
 * [x] CreateBucket
 * [x] DeleteBucket
-* DeleteBucketAnalyticsConfiguration
-* DeleteBucketCors
-* DeleteBucketEncryption
-* DeleteBucketInventoryConfiguration
-* DeleteBucketLifecycle
-* DeleteBucketMetricsConfiguration
-* DeleteBucketPolicy
-* DeleteBucketReplication
+* [] DeleteBucketAnalyticsConfiguration
+* [] DeleteBucketCors
+* [] DeleteBucketEncryption
+* [] DeleteBucketInventoryConfiguration
+* [] DeleteBucketLifecycle
+* [] DeleteBucketMetricsConfiguration
+* [] DeleteBucketPolicy
+* [] DeleteBucketReplication
 * [x] DeleteBucketTagging
-* DeleteBucketWebsite
+* [] DeleteBucketWebsite
 * [x] GetBucketAccelerateConfiguration
-* GetBucketAcl
-* GetBucketAnalyticsConfiguration
-* GetBucketCors
-* GetBucketEncryption
-* GetBucketInventoryConfiguration
-* GetBucketLifecycle
-* GetBucketLifecycleConfiguration
-* GetBucketLocation
-* GetBucketLogging
-* GetBucketMetricsConfiguration
-* GetBucketNotification
-* GetBucketNotificationConfiguration
-* GetBucketPolicy
-* GetBucketPolicyStatus
-* GetBucketReplication
-* GetBucketRequestPayment
+* [] GetBucketAcl
+* [] GetBucketAnalyticsConfiguration
+* [] GetBucketCors
+* [] GetBucketEncryption
+* [] GetBucketInventoryConfiguration
+* [] GetBucketLifecycle
+* [] GetBucketLifecycleConfiguration
+* [] GetBucketLocation
+* [] GetBucketLogging
+* [] GetBucketMetricsConfiguration
+* [] GetBucketNotification
+* [] GetBucketNotificationConfiguration
+* [] GetBucketPolicy
+* [] GetBucketPolicyStatus
+* [] GetBucketReplication
+* [] GetBucketRequestPayment
 * [x] GetBucketTagging
 * [x] GetBucketVersioning
-* GetBucketWebsite
+* [] GetBucketWebsite
 * [x] HeadBucket
-* ListBucketAnalyticsConfigurations
-* ListBucketInventoryConfigurations
-* ListBucketMetricsConfigurations
+* [] ListBucketAnalyticsConfigurations
+* [] ListBucketInventoryConfigurations
+* [] ListBucketMetricsConfigurations
 * [x] ListBuckets
 * [x] PutBucketAccelerateConfiguration
-* PutBucketAcl
-* PutBucketAnalyticsConfiguration
-* PutBucketCors
-* PutBucketEncryption
-* PutBucketInventoryConfiguration
+* [] PutBucketAcl
+* [] PutBucketAnalyticsConfiguration
+* [] PutBucketCors
+* [] PutBucketEncryption
+* [] PutBucketInventoryConfiguration
 * [x] PutBucketLifecycleConfiguration
-* PutBucketLogging
-* PutBucketMetricsConfiguration
-* PutBucketNotificationConfiguration
-* PutBucketPolicy
-* PutBucketReplication
-* PutBucketRequestPayment
+* [] PutBucketLogging
+* [] PutBucketMetricsConfiguration
+* [] PutBucketNotificationConfiguration
+* [] PutBucketPolicy
+* [] PutBucketReplication
+* [] PutBucketRequestPayment
 * [x] PutBucketTagging
 * [x] PutBucketVersioning 
-* PutBucketWebsite
+* [] PutBucketWebsite
 
 ### Object operations
 * [x] AbortMultipartUpload
@@ -62,16 +62,16 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] CreateMultipartUpload
 * [x] DeleteObject
 * [x] DeleteObjects
-* DeleteObjectTagging
-* DeletePublicAccessBlock
+* [] DeleteObjectTagging
+* [] DeletePublicAccessBlock
 * [x] GetObject
 * [x] GetObjectAcl
 * [x] GetObjectLegalHold
 * [x] GetObjectLockConfiguration
-* GetObjectRetention
-* GetObjectTagging
-* GetObjectTorrent
-* GetPublicAccessBlock
+* [] GetObjectRetention
+* [] GetObjectTagging
+* [] GetObjectTorrent
+* [] GetPublicAccessBlock
 * [x] HeadObject
 * [x] ListMultipartUploads
 * [x] ListObjectsV2
@@ -81,13 +81,13 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [x] PutObjectAcl
 * [x] PutObjectLegalHold
 * [x] PutObjectLockConfiguration
-* PutObjectRetention
-* PutObjectTagging
-* PutPublicAccessBlock
+* [] PutObjectRetention
+* [] PutObjectTagging
+* [] PutPublicAccessBlock
 * [x] RestoreObject
-* SelectObjectContent
+* [] SelectObjectContent
 * [x] UploadPart
-* UploadPartCopy
+* [] UploadPartCopy
 
 ### Deprecated
 These are not going to be implemented as they are deprecated.
