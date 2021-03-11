@@ -19,7 +19,7 @@ See the [official S3 API docs](https://docs.aws.amazon.com/en_pv/AmazonS3/latest
 * [ ] GetBucketCors
 * [ ] GetBucketEncryption
 * [ ] GetBucketInventoryConfiguration
-* [ ] GetBucketLifecycleConfiguration
+* [x] GetBucketLifecycleConfiguration
 * [ ] GetBucketLocation
 * [ ] GetBucketNotificationConfiguration
 * [ ] GetBucketLogging
