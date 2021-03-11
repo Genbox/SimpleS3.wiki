@@ -8,7 +8,7 @@
 * [x] DeleteBucketTagging
 * [ ] DeleteBucketWebsite
 * [ ] GetBucketEncryption
-* [ ] GetBucketLifecycleConfiguration
+* [x] GetBucketLifecycleConfiguration
 * [ ] GetBucketLocation
 * [ ] GetBucketNotificationConfiguration
 * [ ] GetBucketPolicy
