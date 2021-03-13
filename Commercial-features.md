@@ -3,7 +3,7 @@ SimpleS3 comes in 2 variants:
 1. **Free** - Everyone can use this variant, except for commercial projects with a paid product.
 2. **Commercial** - Contains a lot of extra features. Only commercial sponsors may use this version.
 
-Here is a list of features included in the commercial version.
+The list below describes the features included in the commercial version. You can see them in action [here](https://github.com/Genbox/SimpleS3/blob/master/src/SimpleS3.ExamplesCommercial/Program.cs).
 
 ### Support for other providers
 SimpleS3 supports multiple providers and more will be added in the future. Currently, we have the following commercial-only providers:
