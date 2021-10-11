@@ -11,30 +11,30 @@ This page describes the current progress for provider support.
 | Bucket | DeleteBucketCors | - | x | | |
 | Bucket | DeleteBucketEncryption | - | x | | |
 | Bucket | DeleteBucketInventoryConfiguration | - | | | |
-| Bucket | DeleteBucketLifecycle | - | | x | |
+| Bucket | DeleteBucketLifecycle | - | | - | |
 | Bucket | DeleteBucketMetricsConfiguration | - | | | |
 | Bucket | DeleteBucketPolicy | - | | | |
-| Bucket | DeleteBucketReplication | - | | x | |
+| Bucket | DeleteBucketReplication | - | | - | |
 | Bucket | DeleteBucketTagging | x | | x | |
 | Bucket | DeleteBucketWebsite | - | | | |
 | Bucket | GetBucketAccelerateConfiguration | x | | | |
-| Bucket | GetBucketAcl | - | x | | x |
+| Bucket | GetBucketAcl | - | - | | - |
 | Bucket | GetBucketAnalyticsConfiguration | - | | | |
-| Bucket | GetBucketCors | - | x | | x |
-| Bucket | GetBucketEncryption | - | x | x | x |
+| Bucket | GetBucketCors | - | - | | - |
+| Bucket | GetBucketEncryption | - | - | - | - |
 | Bucket | GetBucketInventoryConfiguration | - | | | |
 | Bucket | GetBucketLifecycleConfiguration | x | | x | x |
-| Bucket | GetBucketLocation | - | x | | x |
-| Bucket | GetBucketLogging | - | | | x |
+| Bucket | GetBucketLocation | - | - | | - |
+| Bucket | GetBucketLogging | - | | | - |
 | Bucket | GetBucketMetricsConfiguration | - | | | |
-| Bucket | GetBucketNotificationConfiguration | - | | x | |
-| Bucket | GetBucketPolicy | - | | x | |
+| Bucket | GetBucketNotificationConfiguration | - | | - | |
+| Bucket | GetBucketPolicy | - | | - | |
 | Bucket | GetBucketPolicyStatus | - | | | |
-| Bucket | GetBucketReplication | - | | x | |
+| Bucket | GetBucketReplication | - | | - | |
 | Bucket | GetBucketRequestPayment | - | | | |
 | Bucket | GetBucketTagging | x | | x | |
 | Bucket | GetBucketVersioning | x | x | x | x |
-| Bucket | GetBucketWebsite | - | | | x |
+| Bucket | GetBucketWebsite | - | | | - |
 | Bucket | GetObjectLockConfiguration | x | x | x | |
 | Bucket | HeadBucket | x | x | x | x |
 | Bucket | ListBucketAnalyticsConfigurations | - | | | |
@@ -42,21 +42,21 @@ This page describes the current progress for provider support.
 | Bucket | ListBucketMetricsConfigurations | - | | | |
 | Bucket | ListBuckets | x | x | x | x |
 | Bucket | PutBucketAccelerateConfiguration | x | | | |
-| Bucket | PutBucketAcl | - | x | | x |
+| Bucket | PutBucketAcl | - | - | | - |
 | Bucket | PutBucketAnalyticsConfiguration | - | | | |
-| Bucket | PutBucketCors | - | x | | x |
-| Bucket | PutBucketEncryption | - | x | x | x |
+| Bucket | PutBucketCors | - | - | | - |
+| Bucket | PutBucketEncryption | - | - | - | - |
 | Bucket | PutBucketInventoryConfiguration | - | | | |
 | Bucket | PutBucketLifecycleConfiguration | x | | x | x |
-| Bucket | PutBucketLogging | - | | | x |
+| Bucket | PutBucketLogging | - | | | - |
 | Bucket | PutBucketMetricsConfiguration | - | | | |
 | Bucket | PutBucketNotificationConfiguration | - | | x | |
-| Bucket | PutBucketPolicy | - | | x | |
-| Bucket | PutBucketReplication | - | | x | |
+| Bucket | PutBucketPolicy | - | | - | |
+| Bucket | PutBucketReplication | - | | - | |
 | Bucket | PutBucketRequestPayment | - | | | |
 | Bucket | PutBucketTagging | x | | x | |
 | Bucket | PutBucketVersioning  | x | | x | x |
-| Bucket | PutBucketWebsite | - | | | x |
+| Bucket | PutBucketWebsite | - | | | - |
 | Bucket | PutObjectLockConfiguration | x | x | x | |
 | Object | AbortMultipartUpload | x | x | x | x |
 | Object | CompleteMultipartUpload | x | x | x | x |
@@ -69,8 +69,8 @@ This page describes the current progress for provider support.
 | Object | GetObject | x | x | x | x |
 | Object | GetObjectAcl | x | x | | |
 | Object | GetObjectLegalHold | x | x | x | |
-| Object | GetObjectRetention | - | x | x | |
-| Object | GetObjectTagging | - | | x | |
+| Object | GetObjectRetention | - | - | - | |
+| Object | GetObjectTagging | - | | - | |
 | Object | GetObjectTorrent | - | | | |
 | Object | GetPublicAccessBlock | - | | | |
 | Object | HeadObject | x | x | x | x |
@@ -81,10 +81,10 @@ This page describes the current progress for provider support.
 | Object | PutObject | x | x | x | x |
 | Object | PutObjectAcl | x | x | | |
 | Object | PutObjectLegalHold | x | x | x | |
-| Object | PutObjectRetention | - | x | x | |
-| Object | PutObjectTagging | - | | x | |
+| Object | PutObjectRetention | - | - | - | |
+| Object | PutObjectTagging | - | | - | |
 | Object | PutPublicAccessBlock | - | | | |
 | Object | RestoreObject | x | | | |
-| Object | SelectObjectContent | - | | x | |
+| Object | SelectObjectContent | - | | - | |
 | Object | UploadPart | x | x | x | x |
-| Object | UploadPartCopy | - | x | x | |
+| Object | UploadPartCopy | - | - | - | |
