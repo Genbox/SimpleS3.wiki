@@ -88,3 +88,6 @@ This page describes the current progress for provider support.
 | Object | SelectObjectContent | - | | - | |
 | Object | UploadPart | x | x | x | x |
 | Object | UploadPartCopy | - | - | - | |
+
+## Sources
+BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html
