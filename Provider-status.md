@@ -8,8 +8,8 @@ This page describes the current progress for provider support.
 | Bucket | CreateBucket | x | x | x | x |
 | Bucket | DeleteBucket | x | x | x | x |
 | Bucket | DeleteBucketAnalyticsConfiguration | - | | | |
-| Bucket | DeleteBucketCors | - | x | | |
-| Bucket | DeleteBucketEncryption | - | x | | |
+| Bucket | DeleteBucketCors | - | - | | |
+| Bucket | DeleteBucketEncryption | - | - | | |
 | Bucket | DeleteBucketInventoryConfiguration | - | | | |
 | Bucket | DeleteBucketLifecycle | - | | - | |
 | Bucket | DeleteBucketMetricsConfiguration | - | | | |
