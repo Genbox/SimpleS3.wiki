@@ -93,5 +93,5 @@ This page describes the current progress for provider support.
 1. Google does not support this method, but does list versions in the ListObjects call. SimpleS3 forwards the ListObjectVersions call and map it transparently.
 
 ## Sources
-BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html (Updated on 2021-10-15)
-Google Cloud Storage: https://cloud.google.com/storage/docs/xml-api/reference-methods (Updated on 2021-10-15)
+- BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html (Updated on 2021-10-15)
+- Google Cloud Storage: https://cloud.google.com/storage/docs/xml-api/reference-methods (Updated on 2021-10-15)
