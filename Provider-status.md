@@ -50,7 +50,7 @@ This page describes the current progress for provider support.
 | Bucket | PutBucketLifecycleConfiguration | x | | x | x |
 | Bucket | PutBucketLogging | - | | | - |
 | Bucket | PutBucketMetricsConfiguration | - | | | |
-| Bucket | PutBucketNotificationConfiguration | - | | x | |
+| Bucket | PutBucketNotificationConfiguration | - | | - | |
 | Bucket | PutBucketPolicy | - | | - | |
 | Bucket | PutBucketReplication | - | | - | |
 | Bucket | PutBucketRequestPayment | - | | | |
