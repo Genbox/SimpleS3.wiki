@@ -81,13 +81,13 @@ This page describes the current progress for provider support.
 | Object | PutObject | x | x | x | x |
 | Object | PutObjectAcl | x | x | | |
 | Object | PutObjectLegalHold | x | x | x | |
-| Object | PutObjectRetention | - | - | - | |
-| Object | PutObjectTagging | - | | - | |
-| Object | PutPublicAccessBlock | - | | | |
-| Object | RestoreObject | x | | | |
-| Object | SelectObjectContent | - | | - | |
-| Object | UploadPart | x | x | x | x |
-| Object | UploadPartCopy | - | - | - | |
+| Object | PutObjectRetention		| - | - | - | |
+| Object | PutObjectTagging		| - | | - | |
+| Object | PutPublicAccessBlock		| - | | | |
+| Object | RestoreObject		| x | | | |
+| Object | SelectObjectContent		| - | | - | |
+| Object | UploadPart			| x | x | x | x |
+| Object | UploadPartCopy		| - | - | - | |
 
 ## Notes
 1. Google does not support this method, but does list versions in the ListObjects call. SimpleS3 forwards the ListObjectVersions call and map it transparently.
