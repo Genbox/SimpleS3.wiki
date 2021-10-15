@@ -64,7 +64,7 @@ This page describes the current progress for provider support.
 | Object | CreateMultipartUpload | x | x | x | x |
 | Object | DeleteObject | x | x | x | x |
 | Object | DeleteObjects | x | x | x | |
-| Object | DeleteObjectTagging | - | | x | |
+| Object | DeleteObjectTagging | - | | - | |
 | Object | DeletePublicAccessBlock | - | | | |
 | Object | GetObject | x | x | x | x |
 | Object | GetObjectAcl | x | x | | |
