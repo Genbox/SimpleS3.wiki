@@ -76,7 +76,7 @@ This page describes the current progress for provider support.
 | Object | HeadObject | x | x | x | x |
 | Object | ListMultipartUploads | x | x | x | x |
 | Object | ListObjectsV2 | x | x | x | x |
-| Object | ListObjectVersions | x | x | x | |
+| Object | ListObjectVersions | x | x | x | 1 |
 | Object | ListParts | x | x | x | x |
 | Object | PutObject | x | x | x | x |
 | Object | PutObjectAcl | x | x | | |
@@ -88,6 +88,9 @@ This page describes the current progress for provider support.
 | Object | SelectObjectContent | - | | - | |
 | Object | UploadPart | x | x | x | x |
 | Object | UploadPartCopy | - | - | - | |
+
+## Notes
+1. Google does not support this method, but does list versions in the ListObjects call. SimpleS3 forwards the ListObjectVersions call and map it transparently.
 
 ## Sources
 BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html (Updated on 2021-10-15)
