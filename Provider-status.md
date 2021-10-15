@@ -90,4 +90,5 @@ This page describes the current progress for provider support.
 | Object | UploadPartCopy | - | - | - | |
 
 ## Sources
-BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html (Table is up to date as of 2021-10-13)
+BackBlaze B2: https://www.backblaze.com/b2/docs/s3_compatible_api.html (Updated on 2021-10-15)
+Google Cloud Storage: https://cloud.google.com/storage/docs/xml-api/reference-methods (Updated on 2021-10-15)
