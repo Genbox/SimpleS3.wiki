@@ -20,7 +20,7 @@ await d.SendRequestAsync(HttpMethod.GET, "https://bucket.s3.amazonaws.com/myobje
 
 #### Features
 The built-in HttpClientNetworkDriver comes with the following features
-1. Dynamically react to DNS changes in S3 every 5 minutes (provided by [HttpClientFactory](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-requests?view=aspnetcore-3.0)) 
+1. Dynamically react to DNS changes in S3 every 5 minutes (provided by [HttpClientFactory](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/http-requests?view=aspnetcore-3.0))
 2. Advanced retry/timeout policies if you add the Nuget package [Microsoft.Extensions.Http.Polly](https://www.nuget.org/packages/Microsoft.Extensions.Http.Polly/)
 3. Fully asynchronous send/receive functions.
 4. Different levels of logging through [Microsoft.Extensions.Logging](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-3.0) thanks to HttpClient.
