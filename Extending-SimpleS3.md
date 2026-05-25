@@ -64,13 +64,13 @@ internal class GetObjectRequestMarshal : IRequestMarshal<GetObjectRequest>
 {
     public Stream MarshalRequest(GetObjectRequest request, IConfig config)
     {
-        request.SetHeader("x-amz-request-charged", request.RequestPayer == Payer.Requester ? "requester" : null);
+        request.SetHeader("x-amz-request-payer", request.RequestPayer == Payer.Requester ? "requester" : null);
         return null;
     }
 }
 ```
 
-As you can see, it sets the header `x-amz-request-charged` to "requester" if the `RequestPayer` property is set to `Payer.Requester`. We return null since we do not have a stream on the request that we need to send. If your request has stream content, return that instead.
+As you can see, it sets the header `x-amz-request-payer` to "requester" if the `RequestPayer` property is set to `Payer.Requester`. We return null since we do not have a stream on the request that we need to send. If your request has stream content, return that instead.
 
 #### Response
 We need a response that contains the data that comes back from Amazon S3 after we have sent a request. Like requests, we can also inherit from `IHasXXXXX` interfaces in responses, and if we don't have any custom properties, we don't need to make a response marshaller as well.
@@ -105,17 +105,17 @@ internal class GetObjectResponseMarshal : IResponseMarshal<GetObjectRequest, Get
 }
 ```
 
-In this response marshaller, we set the `RequestCharged` property if the HTTP response contains a header called "x-amz-request-charged" and we set the `Content` property to the body response steam.
+In this response marshaller, we set the `RequestCharged` property if the HTTP response contains a header called "x-amz-request-charged" and we set the `Content` property to the body response stream.
 
 #### Operations
 Once you have a request + marshaller and a response + marshaller, then we need to add the function to the SimpleS3 API. If your request is object based, then you add it to ObjectOperations. If it is bucket based, then you add it to BucketOperations. Operations are the lower API layer in SimpleS3 and all functions must be mapped on this level.
 
-Here we have added the `GetObjectAclAsync` method to `ObjectOperations`:
+Here we have added the `GetObjectAsync` method to `ObjectOperations`:
 
 ```csharp
 public class ObjectOperations : IObjectOperations
 {
-    public Task<GetObjectAclResponse> GetObjectAsync(GetObjectRequest request, CancellationToken token = default)
+    public Task<GetObjectResponse> GetObjectAsync(GetObjectRequest request, CancellationToken token = default)
     {
         return _requestHandler.SendRequestAsync<GetObjectRequest, GetObjectResponse>(request, token);
     }

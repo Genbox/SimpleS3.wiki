@@ -35,14 +35,15 @@ The second friend is `IValidationFactory`, which is responsible for giving `Defa
 The third friend is `IRequestStreamWrapper`/`IResponseStreamWrapper`. These 2 interfaces provide you with an extensibility point where you can wrap the request/response stream. The SimpleS3 library uses this feature to support [streaming signatures](https://docs.aws.amazon.com/en_pv/AmazonS3/latest/API/sigv4-streaming.html), but you can also use it yourself if you want.
 
 #### Example
-It is entirely possible for you to create your own request and send it through the `DefaultRequestHandle`r. This is how you create a GetObject request with customer encryption key:
+It is entirely possible for you to create your own request and send it through the `DefaultRequestHandler`. This is how you create a GetObject request with a customer encryption key:
 
 ```csharp
 DefaultRequestHandler handler = new DefaultRequestHandler(...);
 
 GetObjectRequest getReq = new GetObjectRequest("bucket", "key");
 getReq.SseCustomerAlgorithm = SseCustomerAlgorithm.Aes256;
-getReq.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 };
+getReq.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+                                     17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 };
 getReq.SseCustomerKeyMd5 = MD5.Create().ComputeHash(getReq.SseCustomerKey);
 
 await handler.SendRequestAsync<GetObjectRequest,GetObjectResponse>(getReq);
@@ -66,7 +67,8 @@ ObjectOperations o = new ObjectOperations(...);
 
 GetObjectRequest getReq = new GetObjectRequest("bucket", "key");
 getReq.SseCustomerAlgorithm = SseCustomerAlgorithm.Aes256;
-getReq.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 };
+getReq.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+                                     17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 };
 getReq.SseCustomerKeyMd5 = MD5.Create().ComputeHash(getReq.SseCustomerKey);
 
 await o.GetObjectAsync(getReq);
@@ -88,7 +90,8 @@ S3ObjectClient client = new S3ObjectClient(...);
 client.GetObjectAsync("bucket", "key", req =>
 {
     req.SseCustomerAlgorithm = SseCustomerAlgorithm.Aes256;
-    req.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 };
+    req.SseCustomerKey = new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+                                      17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 };
     req.SseCustomerKeyMd5 = MD5.Create().ComputeHash(req.SseCustomerKey);
 });
 ```
@@ -121,7 +124,8 @@ In this example, we download a file using encryption with a customer key. If you
 ```csharp
 await client.Transfer
     .Download("MyBucket", "MyObject")
-    .WithEncryptionCustomerKey(new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 })
+    .WithEncryptionCustomerKey(new byte[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+                                            17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 })
     .ExecuteAsync();
 ```
 
